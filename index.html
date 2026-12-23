@@ -1,0 +1,390 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Aurelia Estates | Luxury Real Estate Islamabad</title>
+
+    <meta name="description"
+        content="Discover luxury homes, apartments, plots and commercial properties in Islamabad with Aurelia Estates.">
+
+    <meta name="theme-color" content="#111111">
+
+    <link rel="stylesheet" href="styles.css">
+
+    <script src="config.js" defer></script>
+    <script src="properties.js" defer></script>
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="site-header">
+        <div class="container header-inner">
+
+            <a href="index.html" class="brand">
+                <span class="brand-mark">A</span>
+
+                <span class="brand-text">
+                    <strong id="businessName">AURELIA ESTATES</strong>
+                    <small>LUXURY REAL ESTATE</small>
+                </span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <nav class="main-nav" id="mainNav">
+                <a href="#home">Home</a>
+                <a href="#properties">Properties</a>
+                <a href="#services">Services</a>
+                <a href="#about">About Us</a>
+                <a href="#contact">Contact</a>
+                <a href="#properties" class="nav-cta">Explore Properties</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- ================= HERO SECTION ================= -->
+
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-overlay"></div>
+
+            <div class="container hero-content">
+
+                <p class="eyebrow">
+                    LUXURY REAL ESTATE • ISLAMABAD
+                </p>
+
+                <h1>
+                    Where Luxury<br>
+                    Finds Its <span>Address.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Discover exceptional properties, elegant homes
+                    and valuable real estate opportunities in Islamabad.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#properties" class="btn btn-gold">
+                        Explore Properties
+                    </a>
+
+                    <a href="#contact" class="btn btn-outline">
+                        Contact Our Team
+                    </a>
+                </div>
+
+                <!-- PROPERTY SEARCH -->
+
+                <div class="search-panel">
+
+                    <div class="search-heading">
+                        <h2>Find Your Property</h2>
+                        <p>Discover a place that feels like yours.</p>
+                    </div>
+
+                    <form id="propertySearchForm" class="search-form">
+
+                        <div class="search-field">
+                            <label for="propertyType">Property Type</label>
+
+                            <select id="propertyType">
+                                <option value="all">All Properties</option>
+                                <option value="house">Houses</option>
+                                <option value="apartment">Apartments</option>
+                                <option value="plot">Plots</option>
+                                <option value="commercial">Commercial</option>
+                            </select>
+                        </div>
+
+                        <div class="search-field">
+                            <label for="propertyPurpose">Purpose</label>
+
+                            <select id="propertyPurpose">
+                                <option value="all">Buy or Rent</option>
+                                <option value="sale">For Sale</option>
+                                <option value="rent">For Rent</option>
+                            </select>
+                        </div>
+
+                        <div class="search-field">
+                            <label for="propertyLocation">Location</label>
+
+                            <select id="propertyLocation">
+                                <option value="all">All Locations</option>
+                                <option value="f-7">F-7</option>
+                                <option value="f-8">F-8</option>
+                                <option value="f-10">F-10</option>
+                                <option value="f-11">F-11</option>
+                                <option value="b-17">B-17</option>
+                                <option value="dha">DHA Islamabad</option>
+                                <option value="bahria">Bahria Town</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="btn btn-gold search-button">
+                            Search
+                        </button>
+
+                    </form>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ================= FEATURED PROPERTIES ================= -->
+
+        <section class="section properties-section" id="properties">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">DISCOVER YOUR NEXT ADDRESS</p>
+                        <h2>Featured Properties</h2>
+                        <p class="section-description">
+                            Explore selected property opportunities in Islamabad.
+                        </p>
+                    </div>
+
+                    <a href="#properties" class="text-link">
+                        View All Properties →
+                    </a>
+                </div>
+
+                <div class="property-grid" id="propertyGrid">
+
+                    <!-- JavaScript will display properties here -->
+
+                </div>
+
+                <p class="results-message" id="resultsMessage"></p>
+
+            </div>
+        </section>
+
+
+        <!-- ================= SERVICES ================= -->
+
+        <section class="section services-section" id="services">
+
+            <div class="container">
+
+                <div class="section-heading centered">
+                    <p class="eyebrow">WHAT WE OFFER</p>
+                    <h2>Real Estate Services</h2>
+                    <p class="section-description">
+                        Professional guidance for your property journey.
+                    </p>
+                </div>
+
+                <div class="services-grid">
+
+                    <article class="service-card">
+                        <div class="service-icon">⌂</div>
+                        <h3>Buy Property</h3>
+                        <p>
+                            Explore residential and commercial
+                            property opportunities.
+                        </p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">⌑</div>
+                        <h3>Rent Property</h3>
+                        <p>
+                            Find suitable homes, apartments and
+                            commercial rental spaces.
+                        </p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">◇</div>
+                        <h3>Sell Property</h3>
+                        <p>
+                            Present your property to potential
+                            buyers through our agency.
+                        </p>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">▤</div>
+                        <h3>Investment Guidance</h3>
+                        <p>
+                            Explore real estate opportunities
+                            and make informed decisions.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ================= ABOUT ================= -->
+
+        <section class="section about-section" id="about">
+
+            <div class="container about-grid">
+
+                <div class="about-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=85"
+                        alt="Luxury modern residential property"
+                    >
+                    <div class="image-label">
+                        <strong>ISLAMABAD</strong>
+                        <span>YOUR NEXT ADDRESS</span>
+                    </div>
+                </div>
+
+                <div class="about-content">
+
+                    <p class="eyebrow">ABOUT OUR AGENCY</p>
+
+                    <h2>
+                        Property Decisions Deserve
+                        <span>Professional Guidance.</span>
+                    </h2>
+
+                    <p>
+                        Welcome to Aurelia Estates, a sample luxury
+                        real estate brand created to demonstrate a
+                        professional property website for Islamabad.
+                    </p>
+
+                    <p>
+                        Our website showcases residential,
+                        commercial, rental and investment property
+                        opportunities in one convenient place.
+                    </p>
+
+                    <a href="#contact" class="btn btn-gold">
+                        Get in Touch
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ================= CONTACT ================= -->
+
+        <section class="section contact-section" id="contact">
+
+            <div class="container contact-grid">
+
+                <div>
+                    <p class="eyebrow">LET'S TALK PROPERTY</p>
+
+                    <h2>
+                        Your Next Property<br>
+                        Journey Starts Here.
+                    </h2>
+
+                    <p>
+                        Contact our team for property enquiries,
+                        consultations and further information.
+                    </p>
+
+                    <a id="contactWhatsApp"
+                        href="#"
+                        class="btn btn-gold"
+                        target="_blank"
+                        rel="noopener">
+                        Chat on WhatsApp
+                    </a>
+                </div>
+
+                <div class="contact-details">
+
+                    <h3>Contact Information</h3>
+
+                    <p>
+                        <strong>Phone:</strong>
+                        <a id="contactPhone" href="#">+92 300 1234567</a>
+                    </p>
+
+                    <p>
+                        <strong>Email:</strong>
+                        <a id="contactEmail" href="#">
+                            info@aureliaestates.example
+                        </a>
+                    </p>
+
+                    <p>
+                        <strong>Office:</strong>
+                        <span id="contactAddress">
+                            Blue Area, Islamabad, Pakistan
+                        </span>
+                    </p>
+
+                    <p>
+                        <strong>Working Hours:</strong>
+                        <span id="workingHours">Monday–Saturday, 9 AM–6 PM</span>
+                    </p>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="site-footer">
+
+        <div class="container footer-inner">
+
+            <div>
+                <a href="#home" class="footer-brand">
+                    AURELIA ESTATES
+                </a>
+
+                <p>Where Luxury Finds Its Address.</p>
+
+                <p class="footer-note">
+                    Demonstration website. Sample business and
+                    property information must be replaced before launch.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#properties">Properties</a>
+                <a href="#services">Services</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <p class="copyright">
+                © <span id="currentYear"></span>
+                <span id="footerBusinessName">AURELIA ESTATES</span>.
+                All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
